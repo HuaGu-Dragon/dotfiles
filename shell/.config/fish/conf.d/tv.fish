@@ -56,7 +56,6 @@ if status is-interactive
                 case '*'
                     commandline -t -- $r
             end
-            commandline -i ' '
         end
         commandline -f repaint
     end

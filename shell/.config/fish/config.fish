@@ -1,12 +1,18 @@
 if status is-interactive
     # Commands to run in interactive sessions can go here
-    set -x GALLIUM_DRIVER d3d12
-    set -x MESA_D3D12_DEFAULT_ADAPTER_NAME NVIDIA
-
     set -g fish_key_bindings fish_vi_key_bindings
     fish_config theme choose catppuccin-mocha --color-theme=dark
     bind --mode insert --sets-mode default jj repaint
     alias ls="eza --icons=always"
+    alias hx="helix"
+
+    zoxide init --cmd cd fish | source
+    function cdi
+        set -l dir (tv zoxide)
+        if test -n "$dir"
+            builtin cd -- "$dir"
+        end
+    end
+
+    starship init fish | source
 end
-zoxide init --cmd cd fish | source
-starship init fish | source

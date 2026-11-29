@@ -1,0 +1,6 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export UV_CACHE_DIR:/data/uv/cache
+SETUVAR --export UV_TOOL_BIN_DIR:/data/uv/bin
+SETUVAR --export UV_TOOL_DIR:/data/uv/tools
+SETUVAR fish_user_paths:/data/uv/bin
