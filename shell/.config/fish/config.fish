@@ -3,7 +3,7 @@ if status is-interactive
     set -g fish_key_bindings fish_vi_key_bindings
     fish_config theme choose catppuccin-mocha --color-theme=dark
     bind --mode insert --sets-mode default jj repaint
-    alias ls="eza --icons=always"
+    alias ls="eza --icons=always --color=always"
     alias hx="helix"
 
     zoxide init --cmd cd fish | source
